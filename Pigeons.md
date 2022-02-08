@@ -12,5 +12,6 @@ Pigeons spawn in the overworld in the biomes listed below. The chance of spawnin
 * Plains
 * Savannah
 * Forest
+* Jungle
 
 </details>
