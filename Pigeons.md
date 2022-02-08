@@ -15,3 +15,6 @@ Pigeons spawn in the overworld in the biomes listed below. The chance of spawnin
 * Jungle
 
 </details>
+
+#### Accessories
+*Note: This is not yet implemented into the main branch yet. It’s currently in [its own branch](https://github.com/ThePoultryMan/Pigeons/tree/1.18/dev-accessories) (See [#1](https://github.com/ThePoultryMan/Pigeons/issues/1)).*
