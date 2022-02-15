@@ -10,7 +10,9 @@ Pigeons will fly around randomly during the day. When it becomes night, they wil
 
 Pigeons will randomly drop items from time to time. These items can be valuable, or they can be trash. For a pigeon to drop an item, it must be tamed. Pigeons have a much lower chance of dropping an item if it is day time.
 
-You can influence what your pigeons drop by changing the block that they are under. Pigeons who are on top of nests will have a higher rate of dropping items, and that boost is higher when it is nighttime.
+Drops can depend on the type of pigeon as well as the biome that they’re in.
+
+*Plan: I would like to add this with a recipe system, but I will first implement it with a simple if else chain.*
 
 ### Spawning
 
