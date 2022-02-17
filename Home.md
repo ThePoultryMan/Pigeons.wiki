@@ -2,4 +2,5 @@ You can find any relevant information you need to know about the Pigeons mod her
 
 ### Quick Links
 
-[Spawning](https://github.com/ThePoultryMan/Pigeons/wiki/Pigeons#Spawning)
+* [Random Drops](https://github.com/ThePoultryMan/Pigeons/wiki/Pigeons#random-drops)
+* [Spawning](https://github.com/ThePoultryMan/Pigeons/wiki/Pigeons#spawning)
