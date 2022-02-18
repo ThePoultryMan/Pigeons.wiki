@@ -28,7 +28,7 @@ There are some drops that are specific to each type of pigeon. (See the dropdown
 
 ### Spawning
 
-Pigeons spawn in the overworld in the biomes listed below. The chance of spawning is diminished by 80% if it is raining. (This is done by adding a 1 in 5 chance of spawning when it rains).
+Pigeons spawn in the overworld in the biomes listed below.
 
 <details>
 <summary>Spawn Biomes</summary>
