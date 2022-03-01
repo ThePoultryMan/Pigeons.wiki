@@ -54,16 +54,28 @@ To breed a pigeon, all you have to do is feed it an item that has either of the 
 
 After crafting an accessory, you can right-click to put them on pigeons that *you* have tamed. To remove the accessory, crouch and right-click.
 
-### Crafting
+### Current Accessories
+
+* Top Hat - Item added by this mod.
+* Beanie - Item added by this mod.
+* Dress Shoes - Item added by this mod.
+* Tie - Item added by this mod.
+* Moss Carpet - Use the vanilla moss carpet item.
 
 <details>
 <summary>Recipes</summary>
-
 
 * Top Hat  
 <img src="https://user-images.githubusercontent.com/66281330/155646342-d6a1077a-e523-440c-a783-ac597e9b9f00.png" alt="Top Hat Crafting Recipe" width=375>
 
 * Beanie
 <img src="https://user-images.githubusercontent.com/66281330/155646850-8fb017d6-ba0c-489d-8a14-b2bcf9b8f96d.png" alt="Beanie Crafting Recipe" width=375>
+
+* Dress Shoes
+<img src="https://user-images.githubusercontent.com/66281330/156085138-39cac33d-7376-4c23-b0dd-ef391a191cc5.png" alt="Beanie Crafting Recipe" width=375>
+
+* Tie
+<img src="https://user-images.githubusercontent.com/66281330/156085243-b0096d27-1862-4d60-9be2-8db5e513884d.png" alt="Beanie Crafting Recipe" width=375>
+
 
 </details>
