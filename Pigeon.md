@@ -60,7 +60,7 @@ After crafting an accessory, you can right-click to put them on pigeons that *yo
 * Beanie - Item added by this mod.
 * Dress Shoes - Item added by this mod.
 * Tie - Item added by this mod.
-* Moss Carpet - Use the vanilla moss carpet item.
+* Moss Carpet - The vanilla moss carpet item.
 
 <details>
 <summary>Recipes</summary>
