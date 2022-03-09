@@ -16,6 +16,8 @@ File name: `pigeon_love_foods`
 
 This tag decides what items have a 50% chance of taming a pigeon. It is important to note that if an item has both tags, it will follow the logic of the `Pigeon Like Foods` tag.
 
+_Note: On the 1.18.0-1 versions, pigeons will also follow these items. This feature doesn't exist on the 1.18.2 version because of code changes on Minecraft's side, and I haven't figured out the new method for doing this._
+
 ### Predefined Items
 
 * Bread Crumbs
