@@ -19,10 +19,10 @@ There are some drops that are specific to each type of pigeon. (See the dropdown
 <details>
 <summary>Special Drops</summary>
 
-* City: Diamond
-* Brown Antwerp Smerle: Raw Iron
-* Gray Antwerp Smerle: Raw Gold
-* Egyptian Swift: Beef
+* City: 1 Diamond
+* Brown Antwerp Smerle: 3 Raw Iron
+* Gray Antwerp Smerle: 7 Raw Copper
+* Egyptian Swift: 5 Cooked Beef
 
 </details>
 
