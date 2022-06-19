@@ -28,13 +28,13 @@ There are some drops that are specific to each type of pigeon. (See the dropdown
 
 ### Spawning
 
-Pigeons spawn in the overworld in the biomes listed below.
+By default, pigeons spawn in the biomes listed below, but their spawns can be configured with [the spawn tags](https://github.com/ThePoultryMan/Pigeons/wiki/Configuration#spawn-configuration).
 
 <details>
 <summary>Spawn Biomes</summary>
 
 * Plains
-* Savannah
+* Savanna
 * Forest
 * Jungle
 
