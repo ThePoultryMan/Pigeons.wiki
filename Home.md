@@ -1,3 +1,5 @@
+_Note: The current version of the wiki reflects version 1.4.0 and any version above. These versions are only available for 1.19+_
+
 You can find any relevant information you need to know about the Pigeons mod here.
 
 ### Quick Links
