@@ -20,7 +20,7 @@ This tag decides what items have a 50% chance of taming a pigeon. It is importan
 
 * Bread Crumbs
 
-_Note: On any 1.18.2 version, this is not respected, and they will only follow Bread Crumbs. However, versions 1.4.0 will once again follow this behavior._
+_Note: On any 1.18.2 version, this is not respected, and they will only follow Bread Crumbs. However, since version 1.4.0, this behavior has been restored._
 
 ## Spawn Biome Tags
 
