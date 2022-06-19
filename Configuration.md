@@ -77,3 +77,48 @@ All the values below need to be a number without decimals, and they shouldn't ha
   "specialDropChance": 100
 }
 ```
+
+## Spawn Configuration
+_Introduced in version 1.4.0_
+
+The ability to configure spawning is still in development, but due to changes made in 1.19, some configuration was added. This configuration is done through adding biomes to tags. Assuming you have some knowledge of tags and datapacks, you can read below to see what these tags are.
+
+### `pigeon_spawn_biomes_high`
+
+**Tag Namespace:** `pigeons` <br />
+**Tag Type:** Biome <br />
+**File Name:** pigeon_spawn_biomes_high.json
+
+Biomes in this tag will spawn pigeons in groups of 3-9 with a weight of 65.
+
+**This tag does not contain any defaults**
+
+### `pigeons_spawn_biomes_medium`
+
+**Tag Namespace:** `pigeons` <br />
+**Tag Type:** Biome <br />
+**File Name:** pigeon_spawn_biomes_medium.json
+
+Biomes in this tag will spawn pigeons in groups of 2-6 with a weight of 45.
+
+<details>
+<summary>Default Biomes/Values</summary>
+
+- Forest/`minecraft:forest`
+- Plains/`minecraft:plains`
+</details>
+
+### `pigeons_spawn_biomes_low`
+
+**Tag Namespace:** `pigeons` <br />
+**Tag Type::** Biome <br />
+**File Name:** pigeon_spawn_biomes_low.json
+
+Biomes in this tag will spawn pigeons in groups of 1-2 with a weight of 15.
+
+<details>
+<summary>Default Biomes/Values</summary>
+
+- Jungle/`minecraft:jungle`
+- Savanna/`minecraft:savanna`
+</details>
