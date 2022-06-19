@@ -122,3 +122,5 @@ Biomes in this tag will spawn pigeons in groups of 1-2 with a weight of 15.
 - Jungle/`minecraft:jungle`
 - Savanna/`minecraft:savanna`
 </details>
+
+_Note: In later versions, these tags will be replaced by a more "in-depth" spawn configuration system. They will still exist, so it won't completely break any configuration. However, you should upgrade to the new system when it releases._
