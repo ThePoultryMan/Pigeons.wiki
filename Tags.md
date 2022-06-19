@@ -21,3 +21,13 @@ _Note: On the 1.18.0-1 versions, pigeons will also follow these items. This feat
 ### Predefined Items
 
 * Bread Crumbs
+
+## Spawn Biome Tags
+
+The tags below control what biomes pigeons spawn in, and in what amount they spawn. For more information about them, go [here](https://github.com/ThePoultryMan/Pigeons/wiki/Configuration#spawn-configuration)
+
+- `pigeon_spawn_biomes_high`: High pigeon spawn rate.
+- `pigeon_spawn_biomes_medium`: "Average" pigeon spawn rate.
+- `pigeon_spawn_biomes_low`: Low pigeons spawn rate
+
+_Note: In later versions, these tags will be replaced by a more "in-depth" spawn configuration system. They will still exist, so it won't completely break any configuration. However, you should upgrade to the new system when it releases._
