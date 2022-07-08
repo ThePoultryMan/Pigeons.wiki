@@ -1,4 +1,4 @@
-_Introduced in version 1.3.0_
+_All the following information is only relevant to the TOML config system introduced in 1.5.0_
 
 ## Special Drops
 
@@ -16,11 +16,10 @@ The special drop for each pigeon type can be configured. The default values can 
 
 _count_ needs to be a number without decimals, and it shouldn't have quotes around it.
 
-```json
-"pigeon_type_in_snake_case": {
-  "item": "modid:item_name",
-  "count": "A number above 0"
-}
+```toml
+[special_drops.city]
+    item = "minecraft:nether_star"
+    count = 11
 ```
 
 </details>
@@ -42,64 +41,38 @@ The chances that the pigeon will drop and item, or a special item. The default v
 
 All the values below need to be a number without decimals, and they shouldn't have quotes around them.
 
-```json
-"dropChanceDay": "A number above 0",
-"dropChanceNight": "A number above 0",
-"specialDropChance": "A number above 2. If set to anything below 2, it will default to 2"
+```toml
+[drop_chances]
+    special = 50
+    night = 3500
+    day = 14500
 ```
 
 </details>
 
-## Default Config
-
-```json
-{
-  "specialDrops": {
-    "egyptian_swift": {
-      "item": "minecraft:cooked_beef",
-      "count": 5
-    },
-    "antwerp_smerle_gray": {
-      "item": "minecraft:raw_copper",
-      "count": 7
-    },
-    "city": {
-      "item": "minecraft:diamond",
-      "count": 1
-    },
-    "antwerp_smerle_brown": {
-      "item": "minecraft:raw_iron",
-      "count": 3
-    }
-  },
-  "dropChanceDay": 17000,
-  "dropChanceNight": 5700,
-  "specialDropChance": 100
-}
-```
-
 ## Spawn Configuration
+### Tags
 _Introduced in version 1.4.0_
 
-The ability to configure spawning is still in development, but due to changes made in 1.19, some configuration was added. This configuration is done through adding biomes to tags. Assuming you have some knowledge of tags and datapacks, you can read below to see what these tags are.
+To configure what biomes Pigeons spawn in, you must use biome tags. The settings of these tags can [be configured](https://github.com/ThePoultryMan/Pigeons/wiki/Configuration#configuration-file) as well.
 
-### `pigeon_spawn_biomes_high`
+#### `pigeon_spawn_biomes_high`
 
 **Tag Namespace:** `pigeons` <br />
 **Tag Type:** Biome <br />
 **File Name:** pigeon_spawn_biomes_high.json
 
-Biomes in this tag will spawn pigeons in groups of 3-9 with a weight of 65.
+(By default) Biomes in this tag will spawn pigeons in groups of 3-9 with a weight of 65.
 
 **This tag does not contain any defaults**
 
-### `pigeons_spawn_biomes_medium`
+#### `pigeons_spawn_biomes_medium`
 
 **Tag Namespace:** `pigeons` <br />
 **Tag Type:** Biome <br />
 **File Name:** pigeon_spawn_biomes_medium.json
 
-Biomes in this tag will spawn pigeons in groups of 2-6 with a weight of 45.
+(By default) Biomes in this tag will spawn pigeons in groups of 2-6 with a weight of 45.
 
 <details>
 <summary>Default Biomes/Values</summary>
@@ -108,13 +81,13 @@ Biomes in this tag will spawn pigeons in groups of 2-6 with a weight of 45.
 - Plains/`minecraft:plains`
 </details>
 
-### `pigeons_spawn_biomes_low`
+#### `pigeons_spawn_biomes_low`
 
 **Tag Namespace:** `pigeons` <br />
 **Tag Type::** Biome <br />
 **File Name:** pigeon_spawn_biomes_low.json
 
-Biomes in this tag will spawn pigeons in groups of 1-2 with a weight of 15.
+(By default) Biomes in this tag will spawn pigeons in groups of 1-2 with a weight of 15.
 
 <details>
 <summary>Default Biomes/Values</summary>
@@ -123,4 +96,82 @@ Biomes in this tag will spawn pigeons in groups of 1-2 with a weight of 15.
 - Savanna/`minecraft:savanna`
 </details>
 
-_Note: In later versions, these tags will be replaced by a more "in-depth" spawn configuration system. They will still exist, so it won't completely break any configuration. However, you should upgrade to the new system when it releases._
+### Configuration File
+
+Each tag has a matching section in the config file that controls the values associated with the tag.
+
+#### Values
+
+- Weight: (Basically) How often the pigeons will spawn in biomes with that tag.
+- The upper limit for how many pigeons will spawn in a group.
+- Min Group: The lower limit for how many pigeons will spawn in a group.
+
+<details>
+<summary>Code Example</summary>
+
+```toml
+[spawning.medium]
+    weight = 35
+    max_group = 5
+    min_group = 3
+```
+
+</details>
+
+## Default Config
+
+```toml
+# A lower number will lead to a higher chance of dropping.
+[drop_chances]
+    # If set to 1 or below, the value will be overriden and set to 2.
+    special = 100
+    night = 5700
+    day = 17000
+
+# Weight: (Basically) How often the pigeons will spawn. Max Group: The upper limit for how many pigeons
+# will spawn in a group. Min Group: The lower limit for how many pigeons will spawn in a group.
+[spawning]
+    # No biomes are in here, by default.
+    [spawning.high]
+        weight = 65
+        max_group = 9
+        min_group = 3
+    # Jungle and Savanna are included, by default.
+    [spawning.low]
+        weight = 15
+        max_group = 2
+        min_group = 1
+    # Plains and Forest (oak) are included, by default.
+    [spawning.medium]
+        weight = 45
+        max_group = 6
+        min_group = 2
+
+[special_drops]
+
+    [special_drops.city]
+        item = "minecraft:diamond"
+        count = 1
+
+    [special_drops.egyptian]
+        item = "minecraft:cooked_beef"
+        count = 5
+
+    [special_drops.antwerp_gray]
+        item = "minecraft:raw_copper"
+        count = 7
+
+    [special_drops.antwerp_brown]
+        item = "minecraft:raw_iron"
+        count = 3
+
+[common_drops]
+    drops = [
+        "minecraft:wheat_seeds",
+        "minecraft:beetroot_seeds",
+        "minecraaft:melon_seeds",
+        "minecraft:pumpkin_seeds",
+        "minecraft:raw_iron",
+        "minecraft:dirt"
+    ]
+```
